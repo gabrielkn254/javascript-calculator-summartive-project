@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javascript Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Summative Lab Part 1: JavaScript Calculator</h1>
+  </header>
+
+  <section class="app-section">
+    
+
+    <div class="app-body">
+
+      <div class="app-title">
+       <h2>Calculator</h2>
+      </div>
+
+      <div class="fields">
+        <input type="number" id="firstNumber" class="input">
+        <input type="number" id="secondNumber" class="input">
+
+        <div class="results-container" id="resultsDiv">
+          <p id="results" class="results"></p>
+        </div>
+      </div>
+
+      <div class="operators">  
+        <button id="addKey" class="add-key key" onclick="pickOperator('+')">+</button>
+        <button id="minusKey" class="minus-key key" onclick="pickOperator('-')">-</button>
+        <button id="multiplyKey" class="multiply-key key" onclick="pickOperator('*')">x</button>
+        <button id="divideKey" class="divide-key key" onclick="pickOperator('/')">÷</button>
+      </div>
+
+      <button class="calculate-btn key" id="calculate" onclick="calculate()">Calculate</button>
+
+    </div>
+
+    <div class="history">
+      <div class="app-title">
+       <h2>History</h2>
+      </div>
+
+      <div class="history-log" id="historyLogDiv">
+        <p>No calculations yet</p>
+      </div>
+
+      <div>
+        <button id="clearHistory" onclick="clearHistoryLog()">Clear</button>
+      </div>
+    </div>
+
+  </section>
+  
+    <footer>
+    <p>© 2026. Gabriel</p>
+    </footer>
+<script src="index.js"></script>
+</body>
+</html>
